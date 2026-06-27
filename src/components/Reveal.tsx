@@ -30,7 +30,7 @@ export function Reveal({
     return () => io.disconnect();
   }, []);
 
-  const Comp = Tag as unknown as "div";
+  const Comp = Tag as ElementType;
   return (
     <Comp
       ref={ref as never}
