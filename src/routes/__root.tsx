@@ -76,20 +76,37 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
+      { name: "theme-color", content: "#063b2b" },
+      { title: "Hasan Green Portfolio — Environmental Innovation by Hasan Ibnu Ali" },
+      {
+        name: "description",
+        content:
+          "Go-green portfolio of Hasan Ibnu Ali, featuring renewable energy experiments, Footstep Generator, conservation work, and youth sustainability initiatives.",
+      },
+      { name: "author", content: "Hasan Ibnu Ali" },
+      { property: "og:site_name", content: "Hasan Green Portfolio" },
+      { property: "og:title", content: "Hasan Green Portfolio — Environmental Innovation by Hasan Ibnu Ali" },
+      {
+        property: "og:description",
+        content:
+          "Renewable energy experiments, Footstep Generator, conservation work, and youth sustainability initiatives.",
+      },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Hasan Green Portfolio" },
+      {
+        name: "twitter:description",
+        content: "Environmental innovation portfolio by Hasan Ibnu Ali.",
+      },
     ],
     links: [
+      { rel: "stylesheet", href: appCss },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: appCss,
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap",
       },
     ],
   }),
