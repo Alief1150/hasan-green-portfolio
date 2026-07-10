@@ -21,10 +21,7 @@ export function Logo({ className = "h-8 w-8" }: { className?: string }) {
         strokeLinecap="round"
       />
       {/* Energy spark / step */}
-      <path
-        d="M22 24l4-6-1.5 5h4l-6 9 1.5-6h-4l2-2z"
-        fill="var(--cream)"
-      />
+      <path d="M22 24l4-6-1.5 5h4l-6 9 1.5-6h-4l2-2z" fill="var(--cream)" />
     </svg>
   );
 }
